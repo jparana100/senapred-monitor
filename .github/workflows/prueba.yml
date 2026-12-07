@@ -1,0 +1,32 @@
+name: Prueba Telegram
+
+on:
+  workflow_dispatch:            # solo manual
+
+permissions:
+  contents: write
+
+concurrency:
+  group: senapred-estado
+  cancel-in-progress: false
+
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Enviar Telegram de prueba
+        env:
+          CALLMEBOT_TG_USER: ${{ secrets.CALLMEBOT_TG_USER }}
+        run: python monitor.py test
+
