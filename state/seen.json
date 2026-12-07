@@ -1,1 +1,34 @@
-{}
+{
+ "seen": [
+  "/alerta/se-declara-alerta-amarilla-para-las-provincias-de-antofagasta-y-tocopilla-por-calor-intenso-2026-12-07-17-10-55|07-12-2026 17:08|Se declara Alerta Amarilla para las provincias de Antofagasta y Tocopilla por calor intenso",
+  "/alerta/se-declara-alerta-amarilla-para-las-comunas-de-huasco-freirina-y-vallenar-por-crecida-2026-11-14-21-37-54|07-12-2026 16:34|Monitoreo Alerta Amarilla para las comunas de Huasco, Freirina y Vallenar por crecida",
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-isla-de-pascua-por-precipitaciones-2026-12-06-14-38-38|07-12-2026 15:46|Se modifica evento de Alerta Temprana Preventiva para la provincia de Isla de Pascua por evento meteorológico",
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-ultima-esperanza-por-tormentas-electricas-2026-12-07-11-25-34|07-12-2026 11:24|Se declara Alerta Temprana Preventiva para la provincia de Última Esperanza por tormentas eléctricas",
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-07-11-21-07|07-12-2026 11:20|Se declara Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico",
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-rios-por-tormentas-electricas-2026-12-07-10-54-12|07-12-2026 10:52|Se declara Alerta Temprana Preventiva para la Región de Los Ríos por tormentas eléctricas",
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-tormentas-electricas-2026-12-07-08-42-07|07-12-2026 08:41|Se declara Alerta Temprana Preventiva para la Región de La Araucanía por tormentas eléctricas",
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-la-comuna-de-camarones-por-tormentas-electricas-2026-12-06-14-17-48|06-12-2026 14:16|Se declara Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por tormentas eléctricas",
+  "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42|05-12-2026 12:37|Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde",
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-rios-por-evento-zoosanitario-2026-04-13-15-31-03|04-12-2026 19:45|Monitoreo Alerta Temprana Preventiva para la Región de Los Ríos por evento zoosanitario",
+  "/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26|04-12-2026 19:11|Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde",
+  "/alerta/se-declara-alerta-amarilla-para-las-comunas-de-los-andes-y-san-esteban-por-crecida-2026-11-29-00-20-25|04-12-2026 18:31|Se modifica Alerta Amarilla para las comunas de San Felipe y Panquehue por crecida",
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-san-felipe-y-las-comunas-de-los-andes-san-esteban-quillota-limache-concon-y-quintero-por-crecida-2026-11-28-22-20-23|04-12-2026 17:43|Se modifica Alerta Temprana Preventiva para las comunas de Concón, Quintero, Limache, Quillota, Los Andes, San Esteban, Llay Llay, Catemu y Santa María por crecida",
+  "/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-pinto-y-coihueco-por-actividad-del-complejo-volcanico-nevados-de-chillan-2026-06-15-18-49-10|04-12-2026 17:01|Monitoreo Alerta Temprana Preventiva para las comunas de Pinto y Coihueco, por actividad del Complejo Volcánico Nevados de Chillán",
+  "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-tierra-amarilla-por-crecida-2026-11-15-20-54-08|03-12-2026 15:10|Se declara Alerta Amarilla por crecida para la comuna de Tierra Amarilla y se cancela Alerta Roja por desborde",
+  "/alerta/se-declara-alerta-roja-para-la-comuna-de-putaendo-por-desborde-2026-11-30-01-34-12|30-11-2026 01:19|Se declara Alerta Roja para la comuna de Putaendo por desborde",
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-comuna-de-alto-del-carmen-por-crecida-2026-09-26-02-27-03|26-11-2026 18:42|Monitoreo Alerta Temprana Preventiva para las comunas de Copiapó y Caldera por crecida",
+  "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-salamanca-por-crecida-2026-11-09-02-13-13|11-11-2026 16:01|Modifica cobertura de Alerta Amarilla para las comunas de La Higuera, La Serena, Coquimbo, Combarbalá, Andacollo, Punitaqui, Canela y Los Vilos por crecida",
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-zoosanitario-2026-04-23-19-16-12|06-11-2026 15:39|Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento zoosanitario",
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-arica-y-parinacota-por-evento-zoosanitario-2026-06-03-13-37-19|02-11-2026 18:08|Monitoreo Alerta Temprana Preventiva para la Región de Arica y Parinacota por evento zoosanitario",
+  "/alerta/se-declara-alerta-temprana-preventiva-nacional-por-calor-2026-11-01-19-51-37|01-11-2026 00:02|Se declara Alerta Temprana Preventiva Nacional por calor",
+  "/alerta/se-modifica-cobertura-de-alerta-temprana-preventiva-para-la-region-de-valparaiso-por-alteracion-sanitaria-2026-03-03-08-31-11|29-10-2026 19:34|Se modifica cobertura de Alerta Temprana Preventiva para la Región de Valparaíso por alteración sanitaria",
+  "/alerta/se-declara-alerta-roja-para-la-comuna-de-arauco-por-remocion-en-masa-2026-10-20-21-44-09|29-10-2026 13:30|Monitoreo Alerta Roja para la comuna de Arauco por remoción en masa"
+ ],
+ "rojas_activas": [
+  "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
+  "/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26",
+  "/alerta/se-declara-alerta-roja-para-la-comuna-de-putaendo-por-desborde-2026-11-30-01-34-12",
+  "/alerta/se-declara-alerta-roja-para-la-comuna-de-arauco-por-remocion-en-masa-2026-10-20-21-44-09"
+ ],
+ "initialized": "2026-12-07T19:10:49.357790-03:00"
+}
