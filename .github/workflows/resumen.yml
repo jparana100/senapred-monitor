@@ -1,0 +1,49 @@
+name: Resumen diario Alertas Rojas
+
+on:
+  schedule:
+    - cron: "52 10 * * *"       # 07:52 Chile en horario de verano (UTC-3)
+  workflow_dispatch:            # ejecución manual o desde cron-job.org
+
+permissions:
+  contents: write
+
+concurrency:
+  group: senapred-estado
+  cancel-in-progress: false
+
+jobs:
+  resumen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Cache del navegador
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ hashFiles('requirements.txt') }}
+
+      - name: Instalar Chromium
+        run: python -m playwright install --with-deps chromium
+
+      - name: Enviar resumen
+        env:
+          CALLMEBOT_TG_USER: ${{ secrets.CALLMEBOT_TG_USER }}
+        run: python monitor.py resumen
+
+      - name: Guardar estado
+        run: |
+          git config user.name "senapred-bot"
+          git config user.email "senapred-bot@users.noreply.github.com"
+          git add state/seen.json
+          git diff --cached --quiet || (git commit -m "estado $(date -u +%FT%TZ)" && git pull --rebase && git push)
