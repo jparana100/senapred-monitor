@@ -26,15 +26,15 @@
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26|07-12-2026 20:23|Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde",
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-pencahue-por-incendio-forestal-2026-12-08-14-09-04|08-12-2026 13:50|Se declara Alerta Roja para la comuna de Pencahue por incendio forestal",
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-pencahue-por-incendio-forestal-2026-12-08-14-09-04|08-12-2026 13:51|Se declara Alerta Roja para la comuna de Pencahue por incendio forestal",
-  "/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-evento-meteorologico-2026-12-08-14-52-01|08-12-2026 14:48|Se declara Alerta Temprana Preventiva para las comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Vallenar y Alto del Carmen por evento meteorológico"
+  "/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-evento-meteorologico-2026-12-08-14-52-01|08-12-2026 14:48|Se declara Alerta Temprana Preventiva para las comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Vallenar y Alto del Carmen por evento meteorológico",
+  "/alerta/se-declara-alerta-roja-para-la-comuna-de-pencahue-por-incendio-forestal-2026-12-08-14-09-04|08-12-2026 15:28|Se cancela Alerta Roja para la comuna de Pencahue por incendio forestal"
  ],
  "rojas_activas": [
   "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26",
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-arauco-por-remocion-en-masa-2026-10-20-21-44-09",
-  "/alerta/se-declara-alerta-roja-para-la-comuna-de-pencahue-por-incendio-forestal-2026-12-08-14-09-04",
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-putaendo-por-desborde-2026-11-30-01-34-12"
  ],
  "initialized": "2026-12-07T19:10:49.357790-03:00",
- "last_check": "2026-12-08T15:32:29.612369-03:00"
+ "last_check": "2026-12-08T15:36:40.496978-03:00"
 }
