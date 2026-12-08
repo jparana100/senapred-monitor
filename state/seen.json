@@ -23,14 +23,16 @@
   "/alerta/se-declara-alerta-temprana-preventiva-nacional-por-calor-2026-11-01-19-51-37|01-11-2026 00:02|Se declara Alerta Temprana Preventiva Nacional por calor",
   "/alerta/se-modifica-cobertura-de-alerta-temprana-preventiva-para-la-region-de-valparaiso-por-alteracion-sanitaria-2026-03-03-08-31-11|29-10-2026 19:34|Se modifica cobertura de Alerta Temprana Preventiva para la Región de Valparaíso por alteración sanitaria",
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-arauco-por-remocion-en-masa-2026-10-20-21-44-09|29-10-2026 13:30|Monitoreo Alerta Roja para la comuna de Arauco por remoción en masa",
-  "/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26|07-12-2026 20:23|Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde"
+  "/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26|07-12-2026 20:23|Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde",
+  "/alerta/se-declara-alerta-roja-para-la-comuna-de-pencahue-por-incendio-forestal-2026-12-08-14-09-04|08-12-2026 13:50|Se declara Alerta Roja para la comuna de Pencahue por incendio forestal"
  ],
  "rojas_activas": [
   "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26",
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-arauco-por-remocion-en-masa-2026-10-20-21-44-09",
+  "/alerta/se-declara-alerta-roja-para-la-comuna-de-pencahue-por-incendio-forestal-2026-12-08-14-09-04",
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-putaendo-por-desborde-2026-11-30-01-34-12"
  ],
  "initialized": "2026-12-07T19:10:49.357790-03:00",
- "last_check": "2026-12-08T14:05:39.759545-03:00"
+ "last_check": "2026-12-08T14:11:01.885783-03:00"
 }
