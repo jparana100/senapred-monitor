@@ -37,7 +37,8 @@
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-maule-por-evento-meteorologico-2026-12-09-14-05-43|09-12-2026 14:03|Se declara Alerta Temprana Preventiva para la Región del Maule por evento meteorológico",
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-evento-meteorologico-2026-12-09-14-43-09|09-12-2026 14:40|Se declara Alerta Temprana Preventiva para la Región del Biobío por evento meteorológico",
   "/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-combarbala-illapel-la-higuera-monte-patria-paihuano-rio-hurtado-salamanca-y-vicuna-por-evento-meteorologico-2026-12-09-16-09-49|09-12-2026 16:07|Se declara Alerta Temprana Preventiva para las comunas de Combarbalá, Illapel, La Higuera, Monte Patria, Paihuano, Río Hurtado, Salamanca y Vicuña por evento meteorológico",
-  "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-uble-por-evento-meteorologico-2026-12-09-16-33-19|09-12-2026 16:30|Se declara Alerta Temprana Preventiva para la Región de Ñuble por evento meteorológico"
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-uble-por-evento-meteorologico-2026-12-09-16-33-19|09-12-2026 16:30|Se declara Alerta Temprana Preventiva para la Región de Ñuble por evento meteorológico",
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-metropolitana-por-evento-meteorologico-2026-12-09-16-48-36|09-12-2026 16:46|Se declara Alerta Temprana Preventiva para la Región Metropolitana por evento meteorológico"
  ],
  "rojas_activas": [
   "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
@@ -46,6 +47,6 @@
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-putaendo-por-desborde-2026-11-30-01-34-12"
  ],
  "initialized": "2026-12-07T19:10:49.357790-03:00",
- "last_check": "2026-12-09T16:45:37.267623-03:00",
+ "last_check": "2026-12-09T16:50:42.328306-03:00",
  "last_resumen": "2026-12-08T19:07:58.297347-03:00"
 }
