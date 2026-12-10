@@ -58,7 +58,8 @@
   "/alerta/se-declara-alerta-amarilla-para-las-comunas-de-san-jose-de-maipo-puente-alto-pirque-la-florida-penalolen-la-reina-las-condes-lo-barnechea-vitacura-y-colina-por-evento-meteorologico-2026-12-10-18-21-56|10-12-2026 18:05|Se declara Alerta Amarilla para las comunas de San José de Maipo, Puente Alto, Pirque, La Florida, Peñalolén, La Reina, Las Condes, Lo Barnechea, Vitacura y Colina por evento meteorológico",
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-07-11-21-07|10-12-2026 19:07|Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico",
   "/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-evento-meteorologico-2026-12-08-14-52-01|10-12-2026 18:44|Se modifica cobertura Alerta Temprana Preventiva para las comunas de Comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Huasco, Freirina, Vallenar y Alto del Carmen por evento meteorológico",
-  "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-metropolitana-por-evento-meteorologico-2026-12-09-16-48-36|10-12-2026 19:51|Se modifica cobertura Temprana Preventiva para las Provincias de Melipilla, Maipo y Talagante y las comunas de Cerrillos, Cerro Navia, Conchalí, El Bosque, Estación Central, Huechuraba, Independencia, La Cisterna, La Granja, La Pintana, Lo Espejo, Lo Prado, Macul, Maipú, Ñuñoa, Pedro Aguirre Cerda, Providencia, Pudahuel, Quilicura, Quinta Normal, Recoleta. Renca, San Joaquín, San Miguel, San Ramón, Santiago, Lampa y Tiltil por evento meteorológico"
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-metropolitana-por-evento-meteorologico-2026-12-09-16-48-36|10-12-2026 19:51|Se modifica cobertura Temprana Preventiva para las Provincias de Melipilla, Maipo y Talagante y las comunas de Cerrillos, Cerro Navia, Conchalí, El Bosque, Estación Central, Huechuraba, Independencia, La Cisterna, La Granja, La Pintana, Lo Espejo, Lo Prado, Macul, Maipú, Ñuñoa, Pedro Aguirre Cerda, Providencia, Pudahuel, Quilicura, Quinta Normal, Recoleta. Renca, San Joaquín, San Miguel, San Ramón, Santiago, Lampa y Tiltil por evento meteorológico",
+  "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42|10-12-2026 20:06|Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde"
  ],
  "rojas_activas": [
   "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
@@ -67,6 +68,6 @@
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-putaendo-por-desborde-2026-11-30-01-34-12"
  ],
  "initialized": "2026-12-07T19:10:49.357790-03:00",
- "last_check": "2026-12-10T20:05:41.642384-03:00",
+ "last_check": "2026-12-10T20:11:30.725118-03:00",
  "last_resumen": "2026-12-09T22:10:07.005661-03:00"
 }
