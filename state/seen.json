@@ -43,7 +43,8 @@
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-rios-por-tormentas-electricas-2026-12-09-19-06-04|09-12-2026 19:04|Se declara Alerta Temprana Preventiva para la Región de Los Ríos por tormentas eléctricas",
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-07-11-21-07|09-12-2026 19:23|Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico",
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-valparaiso-excepto-provincia-de-isla-de-pascua-por-evento-meteorologico-2026-12-09-19-40-50|09-12-2026 19:38|Se declara Alerta Temprana Preventiva para la Región de Valparaíso, excepto Provincia de Isla de Pascua, por evento meteorológico",
-  "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-ohiggins-por-evento-meteorologico-2026-12-09-19-47-44|09-12-2026 19:45|Se declara Alerta Temprana Preventiva para la Región de O'Higgins por evento meteorológico"
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-ohiggins-por-evento-meteorologico-2026-12-09-19-47-44|09-12-2026 19:45|Se declara Alerta Temprana Preventiva para la Región de O'Higgins por evento meteorológico",
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-07-11-21-07|10-12-2026 09:03|Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico"
  ],
  "rojas_activas": [
   "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
@@ -52,6 +53,6 @@
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-putaendo-por-desborde-2026-11-30-01-34-12"
  ],
  "initialized": "2026-12-07T19:10:49.357790-03:00",
- "last_check": "2026-12-10T09:00:55.825287-03:00",
+ "last_check": "2026-12-10T09:05:32.429449-03:00",
  "last_resumen": "2026-12-09T22:10:07.005661-03:00"
 }
