@@ -70,7 +70,8 @@
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-rios-por-evento-meteorologico-2026-12-10-23-15-46|11-12-2026 14:55|Monitoreo de Alerta Temprana Preventiva para la Región de Los Ríos por evento meteorológico",
   "/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-combarbala-illapel-la-higuera-monte-patria-paihuano-rio-hurtado-salamanca-y-vicuna-por-evento-meteorologico-2026-12-09-16-09-49|11-12-2026 15:45|Monitoreo Alerta Temprana Preventiva para las comunas de Combarbalá, Illapel, La Higuera, Monte Patria, Paihuano, Río Hurtado, Salamanca y Vicuña por evento meteorológico",
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-07-11-21-07|11-12-2026 15:58|Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico",
-  "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-evento-meteorologico-2026-12-10-21-01-26|11-12-2026 16:15|Monitoreo Alerta Temprana Preventiva para la Región de La Araucanía por evento meteorológico"
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-evento-meteorologico-2026-12-10-21-01-26|11-12-2026 16:15|Monitoreo Alerta Temprana Preventiva para la Región de La Araucanía por evento meteorológico",
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-uble-por-evento-meteorologico-2026-12-09-16-33-19|11-12-2026 16:25|Monitoreo Alerta Temprana Preventiva para la Región de Ñuble por evento meteorológico"
  ],
  "rojas_activas": [
   "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
@@ -78,6 +79,6 @@
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-arauco-por-remocion-en-masa-2026-10-20-21-44-09"
  ],
  "initialized": "2026-12-07T19:10:49.357790-03:00",
- "last_check": "2026-12-11T16:50:36.766827-03:00",
+ "last_check": "2026-12-11T16:56:12.691038-03:00",
  "last_resumen": "2026-12-11T00:57:02.565094-03:00"
 }
