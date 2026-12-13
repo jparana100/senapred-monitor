@@ -82,7 +82,8 @@
   "/alerta/se-declara-alerta-amarilla-para-las-comunas-de-antofagasta-sierra-gorda-y-maria-elena-por-calor-intenso-2026-12-12-18-10-49|12-12-2026 18:07|Se declara Alerta Amarilla para las comunas de Antofagasta, Sierra Gorda y María Elena por calor intenso",
   "/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-combarbala-illapel-la-higuera-monte-patria-paihuano-rio-hurtado-salamanca-y-vicuna-por-evento-meteorologico-2026-12-09-16-09-49|12-12-2026 18:59|Monitoreo Alerta Temprana Preventiva para las comunas de Combarbalá, Illapel, La Higuera, Monte Patria, Paihuano, Río Hurtado, Salamanca y Vicuña por evento meteorológico",
   "/alerta/se-declara-alerta-amarilla-para-la-provincia-del-tamarugal-por-calor-intenso-2026-12-12-19-20-01|12-12-2026 19:18|Se declara Alerta Amarilla para la Provincia del Tamarugal por calor intenso",
-  "/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-ultima-esperanza-por-tormentas-electricas-2026-12-07-11-25-34|12-12-2026 20:49|Se modifica cobertura y evento Alerta Temprana Preventiva para la provincia de Última Esperanza y comunas de Punta Arenas y Río Verde por precipitaciones"
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-ultima-esperanza-por-tormentas-electricas-2026-12-07-11-25-34|12-12-2026 20:49|Se modifica cobertura y evento Alerta Temprana Preventiva para la provincia de Última Esperanza y comunas de Punta Arenas y Río Verde por precipitaciones",
+  "/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-evento-meteorologico-2026-12-08-14-52-01|12-12-2026 21:40|Monitoreo Alerta Temprana Preventiva para las comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Huasco, Freirina, Vallenar y Alto del Carmen por evento meteorológico"
  ],
  "rojas_activas": [
   "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
@@ -90,6 +91,6 @@
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-arauco-por-remocion-en-masa-2026-10-20-21-44-09"
  ],
  "initialized": "2026-12-07T19:10:49.357790-03:00",
- "last_check": "2026-12-12T22:50:35.399387-03:00",
+ "last_check": "2026-12-12T22:55:34.038115-03:00",
  "last_resumen": "2026-12-12T00:48:41.835350-03:00"
 }
