@@ -93,7 +93,8 @@
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26|14-12-2026 17:49|Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde",
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-antofagasta-por-viento-2026-12-09-13-27-14|14-12-2026 23:57|Se cancela Alerta Temprana Preventiva para la Región de Antofagasta por evento meteorológico",
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26|15-12-2026 11:20|Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde",
-  "/alerta/se-declara-alerta-amarilla-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-calor-intenso-2026-12-15-12-04-55|15-12-2026 11:43|Se declara Alerta Amarilla para las comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Vallenar y Alto del Carmen por calor intenso"
+  "/alerta/se-declara-alerta-amarilla-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-calor-intenso-2026-12-15-12-04-55|15-12-2026 11:43|Se declara Alerta Amarilla para las comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Vallenar y Alto del Carmen por calor intenso",
+  "/alerta/se-declara-alerta-amarilla-para-las-comunas-de-antofagasta-sierra-gorda-y-maria-elena-por-calor-intenso-2026-12-12-18-10-49|15-12-2026 14:58|Se modifica cobertura de Alerta Amarilla para las comunas de Antofagasta, Sierra Gorda y María Elena por calor intenso"
  ],
  "rojas_activas": [
   "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
@@ -101,6 +102,6 @@
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-arauco-por-remocion-en-masa-2026-10-20-21-44-09"
  ],
  "initialized": "2026-12-07T19:10:49.357790-03:00",
- "last_check": "2026-12-15T14:55:40.236455-03:00",
+ "last_check": "2026-12-15T15:00:50.829212-03:00",
  "last_resumen": "2026-12-15T05:02:39.938576-03:00"
 }
