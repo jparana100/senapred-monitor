@@ -103,7 +103,8 @@
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-rios-por-evento-meteorologico-2026-12-16-12-50-05|16-12-2026 12:46|Se declara Alerta Temprana Preventiva para la Región de Los Ríos por evento meteorológico",
   "/alerta/se-declara-alerta-amarilla-para-la-provincia-del-tamarugal-por-calor-intenso-2026-12-12-19-20-01|16-12-2026 14:19|Monitoreo Alerta Amarilla para la provincia del Tamarugal por calor intenso",
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-evento-meteorologico-2026-12-16-15-29-05|16-12-2026 15:27|Se declara Alerta Temprana Preventiva para la Región de La Araucanía por evento meteorológico",
-  "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18|16-12-2026 15:37|Se declara Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico"
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18|16-12-2026 15:37|Se declara Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico",
+  "/alerta/se-declara-alerta-amarilla-para-las-comunas-de-antofagasta-sierra-gorda-y-maria-elena-por-calor-intenso-2026-12-12-18-10-49|16-12-2026 15:56|Monitoreo Alerta Amarilla para la provincia de El Loa y las comunas de Antofagasta, Sierra Gorda y María Elena por calor intenso"
  ],
  "rojas_activas": [
   "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
@@ -111,6 +112,6 @@
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-arauco-por-remocion-en-masa-2026-10-20-21-44-09"
  ],
  "initialized": "2026-12-07T19:10:49.357790-03:00",
- "last_check": "2026-12-16T15:55:32.791586-03:00",
+ "last_check": "2026-12-16T16:05:25.369557-03:00",
  "last_resumen": "2026-12-16T01:53:26.356072-03:00"
 }
