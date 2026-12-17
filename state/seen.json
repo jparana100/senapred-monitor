@@ -115,7 +115,8 @@
   "/alerta/se-declara-alerta-amarilla-para-las-comunas-de-antofagasta-sierra-gorda-y-maria-elena-por-calor-intenso-2026-12-12-18-10-49|17-12-2026 15:53|Se declara Alerta Roja para las comunas de Antofagasta, Sierra Gorda, María Elena, Calama, San Pedro de Atacama y Taltal por calor extremo y cancela Alerta Amarilla por calor intenso",
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18|17-12-2026 16:30|Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico",
   "/alerta/se-declara-alerta-amarilla-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-calor-intenso-2026-12-15-12-04-55|17-12-2026 16:56|Se declara Alerta Roja para las comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Vallenar y Alto del Carmen por calor extremo y cancela Alerta Amarilla por calor intenso",
-  "/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-ultima-esperanza-por-tormentas-electricas-2026-12-17-17-38-21|17-12-2026 17:36|Se declara Alerta Temprana Preventiva para la provincia de Última Esperanza por tormentas eléctricas"
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-ultima-esperanza-por-tormentas-electricas-2026-12-17-17-38-21|17-12-2026 17:36|Se declara Alerta Temprana Preventiva para la provincia de Última Esperanza por tormentas eléctricas",
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18|17-12-2026 18:43|Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico"
  ],
  "rojas_activas": [
   "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
@@ -125,6 +126,6 @@
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-arauco-por-remocion-en-masa-2026-10-20-21-44-09"
  ],
  "initialized": "2026-12-07T19:10:49.357790-03:00",
- "last_check": "2026-12-17T18:41:06.185953-03:00",
+ "last_check": "2026-12-17T18:45:51.314522-03:00",
  "last_resumen": "2026-12-17T13:58:53.649550-03:00"
 }
