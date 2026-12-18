@@ -121,7 +121,8 @@
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-puerto-montt-por-tornado-2026-12-17-20-36-03|18-12-2026 02:51|Monitoreo Alerta Roja para la comuna de Puerto Montt por tornado",
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-ultima-esperanza-por-tormentas-electricas-2026-12-17-17-38-21|18-12-2026 14:30|Se modifica cobertura Alerta Temprana Preventiva para las provincias de Magallanes, Tierra del Fuego y Última Esperanza por tormentas eléctricas",
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18|18-12-2026 14:52|Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico",
-  "/alerta/se-declara-alerta-roja-para-la-region-de-coquimbo-por-calor-extremo-2026-12-18-16-03-00|18-12-2026 16:01|Se declara Alerta Roja para la Región de Coquimbo por calor extremo"
+  "/alerta/se-declara-alerta-roja-para-la-region-de-coquimbo-por-calor-extremo-2026-12-18-16-03-00|18-12-2026 16:01|Se declara Alerta Roja para la Región de Coquimbo por calor extremo",
+  "/alerta/se-declara-alerta-amarilla-para-las-comunas-de-antofagasta-sierra-gorda-y-maria-elena-por-calor-intenso-2026-12-12-18-10-49|18-12-2026 16:16|Se modifica cobertura Alerta Roja para la Región de Antofagasta por calor extremo"
  ],
  "rojas_activas": [
   "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
@@ -133,6 +134,6 @@
   "/alerta/se-declara-alerta-roja-para-la-region-de-coquimbo-por-calor-extremo-2026-12-18-16-03-00"
  ],
  "initialized": "2026-12-07T19:10:49.357790-03:00",
- "last_check": "2026-12-18T16:15:45.856664-03:00",
+ "last_check": "2026-12-18T16:21:05.466439-03:00",
  "last_resumen": "2026-12-17T13:58:53.649550-03:00"
 }
