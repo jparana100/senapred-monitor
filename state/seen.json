@@ -151,7 +151,8 @@
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18|21-12-2026 09:05|Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico",
   "/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-del-borde-costero-continental-entre-las-regiones-de-arica-y-parinacota-y-biobio-y-para-la-comuna-de-juan-fernandez-region-de-valparaiso-por-marejadas-anniormales-2026-12-21-12-38-39|21-12-2026 12:35|Se declara Alerta Temprana Preventiva para las comunas del borde costero continental entre las regiones de Arica y Parinacota y Biobío y para la comuna de Juan Fernández, Región de Valparaíso, por marejadas anormales",
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-evento-meteorologico-2026-12-21-14-11-18|21-12-2026 14:09|Se declara Alerta Temprana Preventiva para la Región del Biobío por evento meteorológico",
-  "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-uble-por-evento-meteorologico-2026-12-21-15-53-23|21-12-2026 15:51|Se declara Alerta Temprana Preventiva para la Región del Ñuble por evento meteorológico"
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-uble-por-evento-meteorologico-2026-12-21-15-53-23|21-12-2026 15:51|Se declara Alerta Temprana Preventiva para la Región del Ñuble por evento meteorológico",
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18|21-12-2026 16:07|Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico"
  ],
  "rojas_activas": [
   "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
@@ -163,6 +164,6 @@
   "/alerta/se-declara-alerta-roja-para-la-region-de-coquimbo-por-calor-extremo-2026-12-18-16-03-00"
  ],
  "initialized": "2026-12-07T19:10:49.357790-03:00",
- "last_check": "2026-12-21T16:35:40.765301-03:00",
+ "last_check": "2026-12-21T16:40:43.475321-03:00",
  "last_resumen": "2026-12-20T12:53:16.177283-03:00"
 }
