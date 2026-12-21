@@ -148,7 +148,8 @@
   "/alerta/se-declara-alerta-amarilla-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-calor-intenso-2026-12-15-12-04-55|20-12-2026 17:26|Monitoreo Alerta Roja para la Región de Atacama por calor extremo",
   "/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-mostazal-codegua-rancagua-machali-requinoa-rengo-malloa-san-fernando-y-chimbarongo-por-evento-meteorologico-2026-12-19-16-11-15|20-12-2026 17:57|Monitoreo Alerta Temprana Preventiva para las Comunas de Mostazal, Codegua, Rancagua, Machalí, Requínoa, Rengo, Malloa, San Fernando y Chimbarongo por evento meteorológico",
   "/alerta/se-declara-alerta-amarilla-para-la-provincia-del-tamarugal-por-calor-intenso-2026-12-20-23-09-51|20-12-2026 22:40|Se declara Alerta Amarilla para la Provincia del Tamarugal por calor intenso",
-  "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18|21-12-2026 09:05|Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico"
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18|21-12-2026 09:05|Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico",
+  "/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-del-borde-costero-continental-entre-las-regiones-de-arica-y-parinacota-y-biobio-y-para-la-comuna-de-juan-fernandez-region-de-valparaiso-por-marejadas-anniormales-2026-12-21-12-38-39|21-12-2026 12:35|Se declara Alerta Temprana Preventiva para las comunas del borde costero continental entre las regiones de Arica y Parinacota y Biobío y para la comuna de Juan Fernández, Región de Valparaíso, por marejadas anormales"
  ],
  "rojas_activas": [
   "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
@@ -160,6 +161,6 @@
   "/alerta/se-declara-alerta-roja-para-la-region-de-coquimbo-por-calor-extremo-2026-12-18-16-03-00"
  ],
  "initialized": "2026-12-07T19:10:49.357790-03:00",
- "last_check": "2026-12-21T12:35:42.269391-03:00",
+ "last_check": "2026-12-21T12:40:39.060931-03:00",
  "last_resumen": "2026-12-20T12:53:16.177283-03:00"
 }
