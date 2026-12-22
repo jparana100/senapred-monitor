@@ -166,7 +166,8 @@
   "/alerta/se-declara-alerta-amarilla-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-calor-intenso-2026-12-15-12-04-55|22-12-2026 13:17|Monitoreo Alerta Roja para la Región de Atacama por calor extremo",
   "/alerta/se-declara-alerta-amarilla-para-la-provincia-del-tamarugal-por-calor-intenso-2026-12-20-23-09-51|22-12-2026 13:25|Monitoreo Alerta Amarilla para la Provincia de Tamarugal por calor intenso",
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-maule-por-evento-meteorologico-2026-12-22-14-17-56|22-12-2026 13:51|Se declara Alerta Temprana Preventiva para la Región del Maule por evento meteorológico",
-  "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-evento-meteorologico-2026-12-21-14-11-18|22-12-2026 14:15|Monitoreo Alerta Temprana Preventiva para la Región del Biobío por evento meteorológico"
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-evento-meteorologico-2026-12-21-14-11-18|22-12-2026 14:15|Monitoreo Alerta Temprana Preventiva para la Región del Biobío por evento meteorológico",
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-uble-por-evento-meteorologico-2026-12-21-15-53-23|22-12-2026 16:15|Monitoreo Alerta Temprana Preventiva para la región de Ñuble por evento meteorológico"
  ],
  "rojas_activas": [
   "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
@@ -176,6 +177,6 @@
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-arauco-por-remocion-en-masa-2026-10-20-21-44-09"
  ],
  "initialized": "2026-12-07T19:10:49.357790-03:00",
- "last_check": "2026-12-22T16:20:46.347611-03:00",
+ "last_check": "2026-12-22T16:25:43.829126-03:00",
  "last_resumen": "2026-12-22T14:44:08.938015-03:00"
 }
