@@ -169,7 +169,8 @@
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-evento-meteorologico-2026-12-21-14-11-18|22-12-2026 14:15|Monitoreo Alerta Temprana Preventiva para la Región del Biobío por evento meteorológico",
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-uble-por-evento-meteorologico-2026-12-21-15-53-23|22-12-2026 16:15|Monitoreo Alerta Temprana Preventiva para la región de Ñuble por evento meteorológico",
   "/alerta/se-declara-alerta-amarilla-para-las-comunas-de-antofagasta-sierra-gorda-y-maria-elena-por-calor-intenso-2026-12-12-18-10-49|22-12-2026 16:49|Monitoreo Alerta Roja para la Región de Antofagasta por calor extremo",
-  "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-rios-por-evento-meteorologico-2026-12-20-17-39-58|22-12-2026 18:05|Monitoreo Alerta Temprana Preventiva para la Región de Los Ríos por evento meteorológico"
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-rios-por-evento-meteorologico-2026-12-20-17-39-58|22-12-2026 18:05|Monitoreo Alerta Temprana Preventiva para la Región de Los Ríos por evento meteorológico",
+  "/alerta/se-declara-alerta-amarilla-para-las-comunas-de-antofagasta-sierra-gorda-y-maria-elena-por-calor-intenso-2026-12-12-18-10-49|22-12-2026 21:26|Monitoreo Alerta Roja para la Región de Antofagasta por calor extremo"
  ],
  "rojas_activas": [
   "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
@@ -179,6 +180,6 @@
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-arauco-por-remocion-en-masa-2026-10-20-21-44-09"
  ],
  "initialized": "2026-12-07T19:10:49.357790-03:00",
- "last_check": "2026-12-22T21:30:41.326361-03:00",
+ "last_check": "2026-12-22T21:36:03.213786-03:00",
  "last_resumen": "2026-12-22T14:44:08.938015-03:00"
 }
