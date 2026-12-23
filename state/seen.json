@@ -177,7 +177,8 @@
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-comuna-de-tocopilla-por-precipitaciones-2026-12-23-03-13-18|23-12-2026 11:44|Se cancela Alerta Temprana Preventiva para la comuna de Tocopilla por precipitaciones",
   "/alerta/se-declara-alerta-amarilla-para-las-comunas-de-antofagasta-sierra-gorda-y-maria-elena-por-calor-intenso-2026-12-12-18-10-49|23-12-2026 12:32|Se modifica cobertura de Alerta Roja para las comunas de Antofagasta, Mejillones, Tocopilla, Taltal y San Pedro de Atacama por calor extremo",
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18|23-12-2026 13:15|Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico",
-  "/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-comuna-de-camarones-por-tormentas-electricas-2026-12-18-16-54-54|23-12-2026 13:32|Se modifica evento de Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por evento meteorológico"
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-comuna-de-camarones-por-tormentas-electricas-2026-12-18-16-54-54|23-12-2026 13:32|Se modifica evento de Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por evento meteorológico",
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-magallanes-y-de-la-antartica-chilena-por-tormentas-electricas-2026-12-23-13-42-07|23-12-2026 13:40|Se declara Alerta Temprana Preventiva para la Región de Magallanes y de la Antártica Chilena por tormentas eléctricas"
  ],
  "rojas_activas": [
   "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
@@ -187,6 +188,6 @@
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-arauco-por-remocion-en-masa-2026-10-20-21-44-09"
  ],
  "initialized": "2026-12-07T19:10:49.357790-03:00",
- "last_check": "2026-12-23T13:40:46.508566-03:00",
+ "last_check": "2026-12-23T13:45:40.925148-03:00",
  "last_resumen": "2026-12-22T14:44:08.938015-03:00"
 }
