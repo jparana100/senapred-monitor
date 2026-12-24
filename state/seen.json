@@ -193,7 +193,8 @@
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-el-loa-y-comunas-de-antofagasta-y-taltal-por-tormentas-electricas-2026-12-18-17-17-53|24-12-2026 14:19|Monitoreo Alerta Temprana Preventiva por tormentas eléctricas para la provincia de El Loa y las comunas de Antofagasta y Taltal",
   "/alerta/se-declara-alerta-amarilla-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-calor-intenso-2026-12-15-12-04-55|24-12-2026 15:33|Monitoreo Alerta Roja para la Región de Atacama por calor extremo",
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-del-tamarugal-por-evento-meteorologico-2026-12-24-10-26-18|24-12-2026 15:37|Monitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico",
-  "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18|24-12-2026 15:47|Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico"
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18|24-12-2026 15:47|Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico",
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-comuna-de-camarones-por-tormentas-electricas-2026-12-18-16-54-54|24-12-2026 16:09|Monitoreo Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por evento meteorológico"
  ],
  "rojas_activas": [
   "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
@@ -203,6 +204,6 @@
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-arauco-por-remocion-en-masa-2026-10-20-21-44-09"
  ],
  "initialized": "2026-12-07T19:10:49.357790-03:00",
- "last_check": "2026-12-24T16:09:50.370716-03:00",
+ "last_check": "2026-12-24T16:10:39.280440-03:00",
  "last_resumen": "2026-12-24T14:29:09.849614-03:00"
 }
