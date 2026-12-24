@@ -185,7 +185,8 @@
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-evento-meteorologico-2026-12-20-15-37-05|23-12-2026 18:31|Monitoreo Alerta Temprana Preventiva para la Región de La Araucanía por evento meteorológico",
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-evento-meteorologico-2026-12-20-15-37-05|23-12-2026 19:27|Monitoreo Alerta Temprana Preventiva para la Región de La Araucanía por evento meteorológico",
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-evento-meteorologico-2026-12-20-15-37-05|23-12-2026 20:55|Monitoreo Alerta Temprana Preventiva para la Región de La Araucanía por evento meteorológico",
-  "/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-comuna-de-camarones-por-tormentas-electricas-2026-12-18-16-54-54|24-12-2026 00:37|Monitoreo Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por evento meteorológico"
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-comuna-de-camarones-por-tormentas-electricas-2026-12-18-16-54-54|24-12-2026 00:37|Monitoreo Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por evento meteorológico",
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18|24-12-2026 08:54|Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico"
  ],
  "rojas_activas": [
   "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
@@ -195,6 +196,6 @@
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-arauco-por-remocion-en-masa-2026-10-20-21-44-09"
  ],
  "initialized": "2026-12-07T19:10:49.357790-03:00",
- "last_check": "2026-12-24T08:55:38.999922-03:00",
+ "last_check": "2026-12-24T09:00:56.396431-03:00",
  "last_resumen": "2026-12-23T14:38:59.171644-03:00"
 }
