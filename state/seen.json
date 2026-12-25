@@ -210,11 +210,11 @@
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-evento-meteorologico-2026-12-20-15-37-05|25-12-2026 12:36|Monitoreo Alerta Temprana Preventiva para la región de La Araucanía por evento meteorológico"
  ],
  "rojas_activas": [
-  "/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26",
   "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
+  "/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26",
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-arauco-por-remocion-en-masa-2026-10-20-21-44-09"
  ],
  "initialized": "2026-12-07T19:10:49.357790-03:00",
- "last_check": "2026-12-25T14:21:11.527822-03:00",
+ "last_check": "2026-12-25T14:30:41.740841-03:00",
  "last_resumen": "2026-12-25T14:25:34.213142-03:00"
 }
