@@ -229,7 +229,8 @@
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-ohiggins-por-amenaza-de-incendios-forestales-2026-12-26-11-05-54|26-12-2026 11:03|Se declara Alerta Temprana Preventiva para la región de O'Higgins por amenaza de incendios forestales",
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-litueche-por-incendio-forestal-2026-12-26-11-19-29|26-12-2026 11:18|Se declara Alerta Roja para la comuna de Litueche por incendio forestal",
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-valparaiso-exceptuando-la-provincia-de-isla-de-pascua-y-comuna-de-juan-fernandez-por-amenaza-de-incendios-forestales-2026-12-26-13-56-21|26-12-2026 13:54|Se declara Alerta Temprana Preventiva para la región de Valparaíso, exceptuando la provincia de Isla de Pascua y comuna de Juan Fernández, por amenaza de incendios forestales",
-  "/alerta/se-declara-alerta-roja-para-la-comuna-de-litueche-por-incendio-forestal-2026-12-26-11-19-29|26-12-2026 14:10|Se cancela Alerta Roja para la comuna de Litueche por incendio forestal"
+  "/alerta/se-declara-alerta-roja-para-la-comuna-de-litueche-por-incendio-forestal-2026-12-26-11-19-29|26-12-2026 14:10|Se cancela Alerta Roja para la comuna de Litueche por incendio forestal",
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-uble-por-amenaza-de-incendios-forestales-2026-12-26-14-26-19|26-12-2026 14:25|Se declara Alerta Temprana Preventiva para la región de Ñuble por amenaza de incendios forestales"
  ],
  "rojas_activas": [
   "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
@@ -238,6 +239,6 @@
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-renca-por-incendio-forestal-2026-12-25-19-02-37"
  ],
  "initialized": "2026-12-07T19:10:49.357790-03:00",
- "last_check": "2026-12-26T14:25:38.500451-03:00",
+ "last_check": "2026-12-26T14:31:06.921159-03:00",
  "last_resumen": "2026-12-25T14:25:34.213142-03:00"
 }
