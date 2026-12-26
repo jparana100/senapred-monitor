@@ -239,16 +239,18 @@
   "/alerta/monitoreo-alerta-temprana-preventiva-para-la-region-de-magallanes-y-de-la-antartica-chilena-por-evento-meteorologico-2026-12-26-16-32-01|26-12-2026 16:30|Monitoreo Alerta Temprana Preventiva para la región de Magallanes y de la Antártica Chilena por evento meteorológico",
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-uble-por-amenaza-de-incendios-forestales-2026-12-26-14-26-19|26-12-2026 14:26|Se declara Alerta Temprana Preventiva para la región de Ñuble por amenaza de incendios forestales",
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-el-loa-y-comunas-de-antofagasta-y-taltal-por-tormentas-electricas-2026-12-18-17-17-53|26-12-2026 17:55|Se modifica Alerta Temprana Preventiva para la Provincia de El Loa y las comunas de Antofagasta, Taltal, Sierra Gorda y María Elena por evento meteorológico",
-  "/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-del-tamarugal-por-evento-meteorologico-2026-12-24-10-26-18|26-12-2026 18:08|Monitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico"
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-del-tamarugal-por-evento-meteorologico-2026-12-24-10-26-18|26-12-2026 18:08|Monitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico",
+  "/alerta/se-declara-alerta-roja-para-la-comuna-de-navidad-por-incendio-forestal-2026-12-26-19-10-41|26-12-2026 19:09|Se declara Alerta Roja para la comuna de Navidad por incendio forestal"
  ],
  "rojas_activas": [
   "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26",
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-arauco-por-remocion-en-masa-2026-10-20-21-44-09",
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-marchige-por-incendio-forestal-2026-12-26-14-45-20",
+  "/alerta/se-declara-alerta-roja-para-la-comuna-de-navidad-por-incendio-forestal-2026-12-26-19-10-41",
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-renca-por-incendio-forestal-2026-12-25-19-02-37"
  ],
  "initialized": "2026-12-07T19:10:49.357790-03:00",
- "last_check": "2026-12-26T19:10:41.497980-03:00",
+ "last_check": "2026-12-26T19:16:10.142486-03:00",
  "last_resumen": "2026-12-25T14:25:34.213142-03:00"
 }
