@@ -236,7 +236,8 @@
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-maule-por-amenaza-de-incendios-forestales-2026-12-26-14-58-18|26-12-2026 14:56|Se declara Alerta Temprana Preventiva para la región del Maule por amenaza de incendios forestales",
   "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-litueche-por-incendio-forestal-2026-12-26-15-51-12|26-12-2026 15:48|Se declara Alerta Amarilla para la comuna de Litueche por incendio forestal",
   "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-puerto-montt-por-interrupcion-de-servicio-basico-de-agua-potable-2026-12-26-16-14-07|26-12-2026 16:11|Se declara Alerta Amarilla para la comuna de Puerto Montt por interrupción de servicio básico de agua potable",
-  "/alerta/monitoreo-alerta-temprana-preventiva-para-la-region-de-magallanes-y-de-la-antartica-chilena-por-evento-meteorologico-2026-12-26-16-32-01|26-12-2026 16:30|Monitoreo Alerta Temprana Preventiva para la región de Magallanes y de la Antártica Chilena por evento meteorológico"
+  "/alerta/monitoreo-alerta-temprana-preventiva-para-la-region-de-magallanes-y-de-la-antartica-chilena-por-evento-meteorologico-2026-12-26-16-32-01|26-12-2026 16:30|Monitoreo Alerta Temprana Preventiva para la región de Magallanes y de la Antártica Chilena por evento meteorológico",
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-uble-por-amenaza-de-incendios-forestales-2026-12-26-14-26-19|26-12-2026 14:26|Se declara Alerta Temprana Preventiva para la región de Ñuble por amenaza de incendios forestales"
  ],
  "rojas_activas": [
   "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
@@ -246,6 +247,6 @@
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-renca-por-incendio-forestal-2026-12-25-19-02-37"
  ],
  "initialized": "2026-12-07T19:10:49.357790-03:00",
- "last_check": "2026-12-26T16:40:43.128442-03:00",
+ "last_check": "2026-12-26T16:45:39.170904-03:00",
  "last_resumen": "2026-12-25T14:25:34.213142-03:00"
 }
