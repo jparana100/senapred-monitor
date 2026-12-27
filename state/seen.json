@@ -246,7 +246,8 @@
   "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-puerto-montt-por-interrupcion-de-servicio-basico-de-agua-potable-2026-12-26-16-14-07|27-12-2026 02:02|Monitoreo Alerta Amarilla para la comuna de Puerto Montt por interrupción de servicio básico de agua potable",
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-del-tamarugal-por-evento-meteorologico-2026-12-24-10-26-18|27-12-2026 02:57|Monitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico",
   "/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-mostazal-codegua-rancagua-machali-requinoa-rengo-malloa-san-fernando-y-chimbarongo-por-evento-meteorologico-2026-12-19-16-11-15|27-12-2026 09:45|Se cancela Alerta Temprana Preventiva para las Comunas de Navidad, Litueche, La Estrella, Pichilemu, Marchigue y Paredones por evento meteorológico",
-  "/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-comuna-de-camarones-por-tormentas-electricas-2026-12-18-16-54-54|27-12-2026 13:14|Monitoreo Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por evento meteorológico"
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-comuna-de-camarones-por-tormentas-electricas-2026-12-18-16-54-54|27-12-2026 13:14|Monitoreo Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por evento meteorológico",
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-el-loa-y-comunas-de-antofagasta-y-taltal-por-tormentas-electricas-2026-12-18-17-17-53|27-12-2026 13:26|Monitoreo Alerta Temprana Preventiva para la Provincia de El Loa y las comunas de Antofagasta, Taltal, Sierra Gorda y María Elena por evento meteorológico"
  ],
  "rojas_activas": [
   "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
@@ -257,6 +258,6 @@
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-renca-por-incendio-forestal-2026-12-25-19-02-37"
  ],
  "initialized": "2026-12-07T19:10:49.357790-03:00",
- "last_check": "2026-12-27T13:50:42.487836-03:00",
+ "last_check": "2026-12-27T13:55:40.022503-03:00",
  "last_resumen": "2026-12-25T14:25:34.213142-03:00"
 }
