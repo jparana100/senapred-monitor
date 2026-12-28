@@ -252,7 +252,8 @@
   "/alerta/monitoreo-alerta-temprana-preventiva-para-la-region-de-magallanes-y-de-la-antartica-chilena-por-evento-meteorologico-2026-12-26-16-32-01|27-12-2026 14:10|Monitoreo Alerta Temprana Preventiva para la Región de Magallanes por evento meteorológico",
   "/alerta/se-declara-alerta-amarilla-para-las-provincias-de-san-felipe-y-los-andes-y-las-comunas-de-petorca-y-cabildo-por-calor-intenso-2026-12-27-16-36-54|27-12-2026 15:22|Se declara Alerta Amarilla para las provincias de San Felipe y Los Andes y las comunas de Petorca y Cabildo por calor intenso",
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-el-loa-y-comunas-de-antofagasta-y-taltal-por-tormentas-electricas-2026-12-18-17-17-53|27-12-2026 16:15|Monitoreo Alerta Temprana Preventiva para la Provincia de El Loa y las comunas de Antofagasta, Taltal, Sierra Gorda y María Elena por evento meteorológico",
-  "/alerta/monitoreo-alerta-temprana-preventiva-para-la-region-de-magallanes-y-de-la-antartica-chilena-por-evento-meteorologico-2026-12-26-16-32-01|27-12-2026 18:41|Monitoreo Alerta Temprana Preventiva para la Región de Magallanes por evento meteorológico"
+  "/alerta/monitoreo-alerta-temprana-preventiva-para-la-region-de-magallanes-y-de-la-antartica-chilena-por-evento-meteorologico-2026-12-26-16-32-01|27-12-2026 18:41|Monitoreo Alerta Temprana Preventiva para la Región de Magallanes por evento meteorológico",
+  "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-tocopilla-por-precipitaciones-2026-12-28-01-58-07|28-12-2026 01:56|Se declara Alerta Amarilla para la comuna de Tocopilla por precipitaciones"
  ],
  "rojas_activas": [
   "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
@@ -260,6 +261,6 @@
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-arauco-por-remocion-en-masa-2026-10-20-21-44-09"
  ],
  "initialized": "2026-12-07T19:10:49.357790-03:00",
- "last_check": "2026-12-28T01:55:35.640923-03:00",
+ "last_check": "2026-12-28T02:00:50.130607-03:00",
  "last_resumen": "2026-12-27T14:09:15.305001-03:00"
 }
