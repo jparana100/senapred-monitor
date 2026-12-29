@@ -272,11 +272,11 @@
   "/alerta/se-declara-alerta-amarilla-para-la-region-del-maule-por-calor-intenso-2026-12-29-13-46-30|29-12-2026 13:39|Se declara Alerta Amarilla para la Región del Maule por calor intenso"
  ],
  "rojas_activas": [
-  "/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26",
   "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
+  "/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26",
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-arauco-por-remocion-en-masa-2026-10-20-21-44-09"
  ],
  "initialized": "2026-12-07T19:10:49.357790-03:00",
- "last_check": "2026-12-29T15:15:43.712633-03:00",
+ "last_check": "2026-12-29T15:26:05.810673-03:00",
  "last_resumen": "2026-12-29T15:21:47.062984-03:00"
 }
