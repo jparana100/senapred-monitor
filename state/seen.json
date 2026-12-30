@@ -282,16 +282,18 @@
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-villa-alemana-por-incendio-forestal-2026-12-30-15-33-56|30-12-2026 14:33|Se declara Alerta Roja para la comuna de Villa Alemana por incendio forestal",
   "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-salamanca-por-crecida-2026-11-09-02-13-13|30-12-2026 15:41|Monitoreo Alerta Amarilla para las comunas de La Higuera, La Serena, Coquimbo, Combarbalá, Andacollo, Punitaqui, Canela y Los Vilos por crecida",
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-la-comuna-de-camarones-por-tormentas-electricas-2026-12-30-15-46-34|30-12-2026 15:45|Se declara Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por tormentas eléctricas",
-  "/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-el-loa-y-las-comunas-de-antofagasta-y-taltal-por-tormentas-electricas-2026-12-30-15-50-30|30-12-2026 15:49|Se declara Alerta Temprana Preventiva para la provincia de El Loa y las comunas de Antofagasta y Taltal por tormentas eléctricas"
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-el-loa-y-las-comunas-de-antofagasta-y-taltal-por-tormentas-electricas-2026-12-30-15-50-30|30-12-2026 15:49|Se declara Alerta Temprana Preventiva para la provincia de El Loa y las comunas de Antofagasta y Taltal por tormentas eléctricas",
+  "/alerta/se-declara-alerta-roja-para-la-comuna-de-lampa-por-incendio-forestal-2026-12-30-16-37-20|30-12-2026 16:21|Se declara Alerta Roja para la comuna de Lampa por incendio forestal"
  ],
  "rojas_activas": [
   "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26",
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-arauco-por-remocion-en-masa-2026-10-20-21-44-09",
+  "/alerta/se-declara-alerta-roja-para-la-comuna-de-lampa-por-incendio-forestal-2026-12-30-16-37-20",
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-villa-alemana-por-incendio-forestal-2026-12-30-15-11-35",
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-villa-alemana-por-incendio-forestal-2026-12-30-15-33-56"
  ],
  "initialized": "2026-12-07T19:10:49.357790-03:00",
- "last_check": "2026-12-30T16:35:35.143159-03:00",
+ "last_check": "2026-12-30T16:41:16.559567-03:00",
  "last_resumen": "2026-12-30T15:11:09.865684-03:00"
 }
