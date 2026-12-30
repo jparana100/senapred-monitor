@@ -270,7 +270,8 @@
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26|29-12-2026 01:18|Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde",
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26|29-12-2026 03:19|Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde",
   "/alerta/se-declara-alerta-amarilla-para-la-region-del-maule-por-calor-intenso-2026-12-29-13-46-30|29-12-2026 13:39|Se declara Alerta Amarilla para la Región del Maule por calor intenso",
-  "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-coquimbo-por-amenaza-de-incendios-forestales-2026-12-29-20-04-50|29-12-2026 19:02|Se declara Alerta Temprana Preventiva para la Región de Coquimbo por amenaza de incendios forestales"
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-coquimbo-por-amenaza-de-incendios-forestales-2026-12-29-20-04-50|29-12-2026 19:02|Se declara Alerta Temprana Preventiva para la Región de Coquimbo por amenaza de incendios forestales",
+  "/alerta/monitoreo-alerta-temprana-preventiva-para-la-region-de-magallanes-y-de-la-antartica-chilena-por-evento-meteorologico-2026-12-26-16-32-01|29-12-2026 20:03|Se modifica cobertura de Alerta Temprana Preventiva para las Provincias de Magallanes y Tierra del Fuego y la comuna de Torres del Paine por evento meteorológico"
  ],
  "rojas_activas": [
   "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
@@ -278,6 +279,6 @@
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-arauco-por-remocion-en-masa-2026-10-20-21-44-09"
  ],
  "initialized": "2026-12-07T19:10:49.357790-03:00",
- "last_check": "2026-12-29T22:05:36.581495-03:00",
+ "last_check": "2026-12-29T22:10:42.483475-03:00",
  "last_resumen": "2026-12-29T15:21:47.062984-03:00"
 }
