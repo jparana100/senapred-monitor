@@ -279,7 +279,8 @@
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-amenaza-de-incendios-forestales-2026-12-30-12-30-08|30-12-2026 12:28|Se declara Alerta Temprana Preventiva para la Región del Biobío por amenaza de incendios forestales",
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-villa-alemana-por-incendio-forestal-2026-12-30-15-11-35|30-12-2026 15:08|Se declara Alerta Roja para la comuna de Villa Alemana por incendio forestal",
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26|30-12-2026 15:15|Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde",
-  "/alerta/se-declara-alerta-roja-para-la-comuna-de-villa-alemana-por-incendio-forestal-2026-12-30-15-33-56|30-12-2026 14:33|Se declara Alerta Roja para la comuna de Villa Alemana por incendio forestal"
+  "/alerta/se-declara-alerta-roja-para-la-comuna-de-villa-alemana-por-incendio-forestal-2026-12-30-15-33-56|30-12-2026 14:33|Se declara Alerta Roja para la comuna de Villa Alemana por incendio forestal",
+  "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-salamanca-por-crecida-2026-11-09-02-13-13|30-12-2026 15:41|Monitoreo Alerta Amarilla para las comunas de La Higuera, La Serena, Coquimbo, Combarbalá, Andacollo, Punitaqui, Canela y Los Vilos por crecida"
  ],
  "rojas_activas": [
   "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
@@ -289,6 +290,6 @@
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-villa-alemana-por-incendio-forestal-2026-12-30-15-33-56"
  ],
  "initialized": "2026-12-07T19:10:49.357790-03:00",
- "last_check": "2026-12-30T15:41:16.973351-03:00",
+ "last_check": "2026-12-30T15:45:50.455862-03:00",
  "last_resumen": "2026-12-30T15:11:09.865684-03:00"
 }
