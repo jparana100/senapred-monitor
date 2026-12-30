@@ -277,7 +277,8 @@
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-comuna-de-camarones-por-tormentas-electricas-2026-12-18-16-54-54|30-12-2026 01:00|Se cancela Alerta Temprana Preventiva para la Provincia de Parinacota y la comuna de Camarones por evento meteorológico",
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-del-tamarugal-por-evento-meteorologico-2026-12-24-10-26-18|30-12-2026 11:37|Se declara Alerta Temprana Preventiva y cancela Alerta Amarilla para la provincia del Tamarugal por evento meteorológico",
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-amenaza-de-incendios-forestales-2026-12-30-12-30-08|30-12-2026 12:28|Se declara Alerta Temprana Preventiva para la Región del Biobío por amenaza de incendios forestales",
-  "/alerta/se-declara-alerta-roja-para-la-comuna-de-villa-alemana-por-incendio-forestal-2026-12-30-15-11-35|30-12-2026 15:08|Se declara Alerta Roja para la comuna de Villa Alemana por incendio forestal"
+  "/alerta/se-declara-alerta-roja-para-la-comuna-de-villa-alemana-por-incendio-forestal-2026-12-30-15-11-35|30-12-2026 15:08|Se declara Alerta Roja para la comuna de Villa Alemana por incendio forestal",
+  "/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26|30-12-2026 15:15|Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde"
  ],
  "rojas_activas": [
   "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
@@ -286,6 +287,6 @@
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-villa-alemana-por-incendio-forestal-2026-12-30-15-11-35"
  ],
  "initialized": "2026-12-07T19:10:49.357790-03:00",
- "last_check": "2026-12-30T15:16:15.804822-03:00",
+ "last_check": "2026-12-30T15:21:20.469969-03:00",
  "last_resumen": "2026-12-30T15:11:09.865684-03:00"
 }
