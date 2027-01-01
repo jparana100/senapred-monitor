@@ -297,7 +297,9 @@
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-del-tamarugal-por-evento-meteorologico-2026-12-24-10-26-18|31-12-2026 19:01|Monitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico",
   "/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-la-comuna-de-camarones-por-tormentas-electricas-2026-12-30-15-46-34|31-12-2026 19:06|Se modifica Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por evento meteorológico",
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-lampa-por-incendio-forestal-2026-12-30-16-37-20|31-12-2026 19:17|Monitoreo Alerta Amarilla para la comuna de Lampa por incendio forestal",
-  "/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26|31-12-2026 21:39|Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde"
+  "/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26|31-12-2026 21:39|Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde",
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-tormentas-electricas-2027-01-01-13-53-49|01-01-2027 13:53|Se declara Alerta Temprana Preventiva para la Región de La Araucanía por tormentas eléctricas",
+  "/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-la-comuna-de-camarones-por-tormentas-electricas-2026-12-30-15-46-34|01-01-2027 13:49|Monitoreo Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por evento meteorológico"
  ],
  "rojas_activas": [
   "/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
@@ -305,6 +307,6 @@
   "/alerta/se-declara-alerta-roja-para-la-comuna-de-arauco-por-remocion-en-masa-2026-10-20-21-44-09"
  ],
  "initialized": "2026-12-07T19:10:49.357790-03:00",
- "last_check": "2027-01-01T13:50:36.504482-03:00",
+ "last_check": "2027-01-01T13:56:05.250321-03:00",
  "last_resumen": "2026-12-31T15:17:10.012576-03:00"
 }
